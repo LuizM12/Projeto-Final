@@ -157,27 +157,19 @@ componentDialog.addEventListener("click", (event) => {
 
 const tutorialDialog = document.getElementById("tutorial-dialog");
 const tutorialVideo = document.getElementById("tutorial-video");
-const tutorialStatus = document.getElementById("tutorial-status");
 
 document.getElementById("btnTutorial").addEventListener("click", () => {
     tutorialDialog.showModal();
-    tutorialVideo.load();
-});
-
-tutorialVideo.addEventListener("loadedmetadata", () => {
-    tutorialStatus.hidden = true;
-});
-
-tutorialVideo.addEventListener("error", () => {
-    tutorialStatus.textContent = "Vídeo indisponível. Coloque o arquivo TodasMissão.mp4 na pasta do projeto.";
-    tutorialStatus.hidden = false;
+    tutorialVideo.src = tutorialVideo.dataset.src;
 });
 
 document.getElementById("tutorial-dismiss").addEventListener("click", () => tutorialDialog.close());
 tutorialDialog.addEventListener("click", (event) => {
     if (event.target === tutorialDialog) tutorialDialog.close();
 });
-tutorialDialog.addEventListener("close", () => tutorialVideo.pause());
+tutorialDialog.addEventListener("close", () => {
+    tutorialVideo.src = "about:blank";
+});
 
 // ESC termina o fio atual / sai do modo fio
 document.addEventListener("keydown", (event) => {
