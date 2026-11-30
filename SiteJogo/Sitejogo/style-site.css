@@ -73,14 +73,16 @@ h1, h2, h3, button {
 
 .nav-links {
   display: flex;
-  gap: 2rem;
+  flex: 1;
+  justify-content: space-evenly;
+  gap: 1rem;
 }
 
 .nav-links a {
   text-decoration: none;
   color: #c8c8c8;
   font-weight: 600;
-  font-size: 1.1rem;
+  font-size: 1.2rem;
   letter-spacing: 0.5px;
   transition: var(--transition);
 }
