@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THINKERS — EletroSim</title>
+  <link rel="stylesheet" href="style-site.css">
+  <link rel="icon" type="image/x-icon" href="./assets/logo-icon.png">
+</head>
+<body>
+
+  <!-- ========================================== -->
+  <!-- CABEÇALHO / NAVEGAÇÃO                      -->
+  <!-- ========================================== -->
+  <header class="topbar">
+    <div class="header-container">
+      <a class="brand" href="../../ALPE/index.html">
+        <img src="assets/logo07.png" alt="CurrentFlow Logo" class="brand-logo-img">
+      </a>
+      <nav class="nav-links">
+        <a href="#jogo">O Jogo</a>
+        <a href="#pecas">Peças</a>
+        <a href="#modos">Modos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- ========================================== -->
+    <!-- 1. SEÇÃO HERO & CARROSSEL                  -->
+    <!-- ========================================== -->
+    <section class="hero" id="inicio">
+      <div class="carousel-container">
+        <div class="carousel-track" id="carouselTrack">
+          <!-- SLIDE 1 -->
+          <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('../eletricoooo.jpg');">
+            <div class="hero-copy">
+              <span class="eyebrow">⚡ PUZZLES</span>
+              <h1>FECHE O CIRCUITO.</h1>
+              <p>Arraste fios, ligue baterias e leve a corrente até a última lâmpada com precisão.</p>
+            </div>
+          </div>
+          <!-- SLIDE 2 -->
+          <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('../eletricooo.jpg');">
+            <div class="hero-copy">
+              <span class="eyebrow">💡 DESAFIOS</span>
+              <h1>NOVOS NÍVEIS.</h1>
+              <p>Desbloqueie componentes avançados e resolva circuitos elétricos complexos.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Botões do Carrossel -->
+        <button class="carousel-btn prev-btn" id="prevBtn" aria-label="Anterior">❮</button>
+        <button class="carousel-btn next-btn" id="nextBtn" aria-label="Próximo">❯</button>
+      </div>
+      
+      <div class="hero-actions">
+        <a href="../../Elétrica/interface_mvp.html" class="btn-primary" id="playNow">
+          <span>▶</span> JOGAR AGORA
+        </a>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 2. SEÇÃO DE PEÇAS DO CIRCUITO             -->
+    <!-- ========================================== -->
+    <section class="section-container" id="pecas">
+      <div class="section-heading">
+        <h2>AS PEÇAS DO CIRCUITO</h2>
+        <p>Cinco componentes básicos, combinações infinitas. Entender cada um é essencial para dominar o jogo.</p>
+      </div>
+      <div class="cards-grid">
+        <article class="part-card">
+          <div class="part-icon yellow">▭</div>
+          <h3>ENERGIA</h3>
+          <p>A fonte de energia de toda fase.</p>
+        </article>
+        <article class="part-card">
+          <div class="part-icon purple">ϟ</div>
+          <h3>FIO</h3>
+          <p>Conduz a corrente entre as peças.</p>
+        </article>
+        <article class="part-card">
+          <div class="part-icon pink">⊙</div>
+          <h3>INTERRUPTOR</h3>
+          <p>Abre e fecha o caminho da corrente.</p>
+        </article>
+        <article class="part-card">
+          <div class="part-icon green">⌘</div>
+          <h3>SÍMBOLOS</h3>
+          <p>Representam funções no circuito.</p>
+        </article>
+        <article class="part-card">
+          <div class="part-icon gold">♧</div>
+          <h3>LÂMPADA</h3>
+          <p>Acenda todas para vencer a fase.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 3. SEÇÃO DE VÍDEO / DEMONSTRAÇÃO           -->
+    <!-- ========================================== -->
+    <section class="section-container video-section" id="jogo">
+      <div class="video-card">
+        <video controls autoplay muted loop playsinline class="video-local">
+          <source src="368458.mp4" type="video/mp4">
+          Seu navegador não suporta vídeos HTML5.
+        </video>
+        <div class="video-overlay-copy">
+          <h2>VEJA A CORRENTE EM AÇÃO</h2>
+          <p>Fios se cruzando, testes práticos e a lâmpada final acendendo em tempo real.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 4. SEÇÃO COMO SE JOGA                      -->
+    <!-- ========================================== -->
+    <section class="section-container how-to-section" id="modos">
+      <div class="how-to-content">
+        <h2>COMO SE JOGA</h2>
+        <div class="steps-list">
+          <div class="step-item">
+            <span class="step-number">1</span>
+            <p class="step-text">Toque nas peças para girar os fios e formar um caminho contínuo.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-number">2</span>
+            <p class="step-text">Ajuste a posição dos componentes para criar um trajeto elétrico válido.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-number">3</span>
+            <p class="step-text">Feche o circuito com sucesso e acenda todas as lâmpadas da fase.</p>
+          </div>
+        </div>
+      </div>
+      <div class="how-to-image">
+        <img src="../jogo.png" alt="Demonstração do Jogo">
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 5. SEÇÃO SOBRE NÓS                         -->
+    <!-- ========================================== -->
+    <section class="section-container about-section" id="sobre">
+      <div class="about-card">
+        <h2>SOBRE NÓS</h2>
+        <p>
+          A <strong>Thinkers</strong> é uma plataforma educacional desenvolvida pela <strong>ALPE</strong> que une tecnologia, educação e inovação para transformar o aprendizado de circuitos elétricos. Por meio de um simulador virtual, oferecemos aos estudantes uma forma interativa e segura de aprender, explorar e montar circuitos elétricos, tornando o ensino de elétrica mais dinâmico, acessível e contribuindo para a formação de novos profissionais.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 6. SEÇÃO EQUIPE & CONTATO                  -->
+    <!-- ========================================== -->
+    <section class="section-container team-contact-section" id="contato">
+      <div class="contact-box">
+        <h3 class="contact-title">Fale Conosco</h3>
+        <form action="#" method="POST" class="contact-form">
+          <input type="text" name="nome" placeholder="Seu nome" required class="input-minimal">
+          <input type="email" name="email" placeholder="Seu e-mail" required class="input-minimal">
+          <textarea name="mensagem" placeholder="Sua mensagem..." rows="3" required class="input-minimal"></textarea>
+          <button type="submit" class="btn-minimal">Enviar Mensagem</button>
+        </form>
+      </div>
+
+      <div class="team-grid">
+        <article class="team-card">
+          <a href="https://github.com/anxbtz" target="_blank" rel="noopener">
+            <img src="../anaaa.png" alt="Ana" class="team-avatar">
+            <span>Ana</span>
+          </a>
+        </article>
+        <article class="team-card">
+          <a href="https://github.com/jazzemi" target="_blank" rel="noopener">
+            <img src="../emiliii.png" alt="Emily" class="team-avatar">
+            <span>Emily</span>
+          </a>
+        </article>
+        <article class="team-card">
+          <a href="https://github.com/LuizM12" target="_blank" rel="noopener">
+            <img src="../zeee.png" alt="Luiz" class="team-avatar">
+            <span>Luiz</span>
+          </a>
+        </article>
+        <article class="team-card">
+          <a href="https://github.com/Ephoebi" target="_blank" rel="noopener">
+            <img src="../pedrooo.png" alt="Pedro" class="team-avatar">
+            <span>Pedro</span>
+          </a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================== -->
+  <!-- ELEMENTOS DE SUPORTE (TOAST / SCRIPTS)     -->
+  <!-- ========================================== -->
+  <div class="toast" id="toast">Ação realizada com sucesso.</div>
+
+  <script src="script-site.js"></script>
+</body>
+</html>
