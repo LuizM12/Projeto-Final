@@ -49,6 +49,13 @@ h1, h2, h3, button {
   z-index: 100;
 }
 
+.header-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
 .brand {
   display: flex;
   align-items: center;
@@ -71,9 +78,9 @@ h1, h2, h3, button {
 
 .nav-links a {
   text-decoration: none;
-  color: var(--text-muted);
+  color: #c8c8c8;
   font-weight: 600;
-  font-size: 0.9rem;
+  font-size: 1.1rem;
   letter-spacing: 0.5px;
   transition: var(--transition);
 }
