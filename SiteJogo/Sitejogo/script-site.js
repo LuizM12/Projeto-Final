@@ -37,13 +37,13 @@ if (track) {
     });
   }
 
-   if (prevBtn) {
+  if (prevBtn) {
     prevBtn.addEventListener('click', () => {
       moveToSlide(currentIndex - 1);
       resetAutoPlay();
     });
   }
-  
+
   function startAutoPlay() {
     autoSlideInterval = setInterval(() => {
       moveToSlide(currentIndex + 1);
